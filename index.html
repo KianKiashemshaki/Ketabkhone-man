@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1220">
+<title>شهید بهشتی رودهن</title>
+<style>
+:root{color-scheme:dark;--bg:#08111f;--panel:#111d2e;--panel2:#192940;--line:#2b3c55;--text:#f4f7fb;--muted:#9aabc1;--accent:#38bdf8;--accent2:#0ea5e9;--danger:#fb7185;--ok:#34d399}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0,#17334a 0,transparent 35%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;min-height:100vh}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:12px;padding:11px 15px;background:var(--accent2);color:#00111d;font-weight:700}button:disabled{opacity:.5;cursor:not-allowed}input,select,textarea{width:100%;padding:12px;border-radius:11px;border:1px solid var(--line);background:#0b1423;color:var(--text);outline:none}input:focus,select:focus,textarea:focus{border-color:var(--accent)}textarea{min-height:90px;resize:vertical}.small{font-size:12px;color:var(--muted);line-height:1.9}.muted{color:var(--muted)}.hidden{display:none!important}.danger{background:#7f1d35;color:#fff}.success{background:#065f46;color:#fff}.ghost{background:var(--panel2);color:var(--text);border:1px solid var(--line)}.secondary{background:#26374f;color:#e5f4ff}.field{margin:12px 0}.field label{display:block;font-size:12px;color:var(--muted);margin:0 0 7px}.panel{padding:18px;border:1px solid var(--line);background:var(--panel);border-radius:17px;margin-bottom:14px}.panel h3{margin:0 0 14px;font-size:16px}.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.row>*{flex:1}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.loginwrap{width:min(720px,calc(100% - 24px));margin:4vh auto}.brandbox{text-align:center;margin:0 auto 18px}.logo{width:62px;height:62px;border-radius:19px;background:linear-gradient(135deg,#38bdf8,#2563eb);display:grid;place-items:center;color:#031525;font-size:28px;font-weight:900;margin:0 auto 12px}.entrygrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:9px;margin:18px 0}.entry{background:var(--panel2);color:var(--text);border:1px solid var(--line);min-height:70px}.entry.active{border-color:var(--accent);background:#12304a}.authbox{padding:20px;border:1px solid var(--line);background:rgba(17,29,46,.97);border-radius:22px;box-shadow:0 24px 80px #0007}.notice{padding:11px;border:1px solid #6b4e27;background:#302718;color:#f8d99a;border-radius:12px;font-size:12px;line-height:1.9;margin-top:12px}.status{min-height:22px;margin-top:8px;font-size:12px;color:var(--muted);line-height:1.8}.top{height:62px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 16px;background:#0d1726;position:sticky;top:0;z-index:5}.brand{font-weight:800}.brand span{color:var(--accent)}.top-actions{display:flex;gap:8px;align-items:center}.layout{display:grid;grid-template-columns:270px 1fr;min-height:calc(100vh - 62px)}aside{border-left:1px solid var(--line);padding:15px;background:#0e1929}.userbox{padding:13px;background:var(--panel);border:1px solid var(--line);border-radius:15px;margin-bottom:13px}.userrow{display:flex;gap:10px;align-items:center}.avatar{width:40px;height:40px;border-radius:13px;background:#164e63;display:grid;place-items:center;font-weight:800;color:#a5f3fc}.navtitle{font-size:11px;color:var(--muted);margin:17px 4px 7px}.navbtn,.room{width:100%;display:flex;justify-content:space-between;text-align:right;background:transparent;color:var(--text);padding:10px 11px;border-radius:11px;font-weight:500}.navbtn.active,.room.active,.navbtn:hover,.room:hover{background:var(--panel2)}.roomlist{max-height:42vh;overflow:auto}.unread-dot{display:inline-block;width:9px;height:9px;min-width:9px;border-radius:50%;background:#ef4444;box-shadow:0 0 0 2px #0e1929;margin-right:8px;vertical-align:middle}.room-label{display:flex;align-items:center;gap:4px;min-width:0}.room-label span:first-child{overflow:hidden;text-overflow:ellipsis}.room small{color:var(--muted)}main{padding:17px;min-width:0}.welcome{padding:16px;border:1px solid var(--line);background:linear-gradient(120deg,#132c43,#121c2d);border-radius:17px;margin-bottom:14px}.chat{border:1px solid var(--line);border-radius:17px;background:var(--panel);height:min(65vh,680px);display:flex;flex-direction:column;overflow:hidden}.chathead{padding:13px 16px;border-bottom:1px solid var(--line);font-weight:700;display:flex;justify-content:space-between;gap:8px}.messages{flex:1;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:9px}.bubble{max-width:min(86%,650px);padding:10px 12px;border-radius:14px;background:#1d2c42;align-self:flex-start;line-height:1.8;overflow-wrap:anywhere}.bubble.mine{align-self:flex-end;background:#075985}.bubble .meta{font-size:10px;color:#c1d3e6;margin-top:5px}.bubble img,.bubble video{display:block;max-width:100%;max-height:300px;border-radius:10px;margin-top:7px}.msgtools{display:flex;gap:5px;margin-top:6px}.msgtools button{padding:4px 8px;font-size:10px}.composer{display:flex;gap:8px;padding:11px;border-top:1px solid var(--line);align-items:center}.composer input[type=text]{flex:1}.composer input[type=file]{max-width:135px;font-size:11px;padding:8px}.empty{margin:auto;text-align:center;color:var(--muted);line-height:2}.footer{text-align:center;color:#71839b;font-size:11px;padding:17px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:12px;min-width:560px}th,td{padding:10px;border-bottom:1px solid var(--line);text-align:right;vertical-align:middle}th{color:#b9d8ed;background:#14243a}.pill{display:inline-block;padding:3px 8px;border-radius:20px;background:#243b55;font-size:10px}.toolrow{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.toolrow button{flex:0 0 auto}.stat{background:#15263b;border:1px solid var(--line);border-radius:13px;padding:13px}.stat b{font-size:20px;display:block;margin-bottom:4px}.filelink{color:#7dd3fc;text-decoration:underline}.toast{position:fixed;bottom:15px;left:15px;right:15px;margin:auto;max-width:500px;background:#15324b;border:1px solid #2c6687;padding:12px;border-radius:12px;z-index:20;text-align:center;font-size:13px}.section{display:none}.section.active{display:block}
+@media(max-width:760px){.layout{grid-template-columns:1fr}aside{border-left:0;border-bottom:1px solid var(--line);padding:10px}.roomlist{display:flex;overflow:auto;max-height:none;gap:5px}.room{white-space:nowrap;width:auto;min-width:max-content}.navtitle{display:none}main{padding:10px}.chat{height:58vh}.top{padding:0 10px}.brand{font-size:13px}.top-actions .small{display:none}.composer{flex-wrap:wrap}.composer input[type=file]{max-width:115px}.entrygrid{grid-template-columns:repeat(2,1fr)}}
+
+/* Mobile-first admin refresh */
+html{width:100%;max-width:100%;overflow-x:hidden;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{width:100%;max-width:100%;overflow-x:hidden;font-size:16px}
+#app,.layout,main,aside{width:100%;max-width:100%;min-width:0}
+.admin-hero{display:flex;align-items:center;gap:14px;padding:18px;margin:0 0 14px;border:1px solid #28506a;border-radius:18px;background:linear-gradient(135deg,#12344b,#142238)}
+.admin-mark{width:52px;height:52px;flex:0 0 52px;border-radius:16px;display:grid;place-items:center;background:#164e63;font-size:25px}
+.admin-hero h2{font-size:19px;margin:0 0 6px}.admin-hero p{font-size:13px;color:var(--muted);margin:0;line-height:1.8}
+.admin-shortcuts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:0 0 14px}
+.admin-shortcuts button{min-height:48px;padding:10px 8px;font-size:13px;white-space:normal}
+#adminSection .panel{padding:16px;margin-bottom:12px;border-radius:16px;scroll-margin-top:78px}
+#adminSection .panel h3{font-size:16px;line-height:1.7;margin-bottom:12px}
+#adminSection .field{margin:13px 0}
+#adminSection input,#adminSection select,#adminSection textarea{min-height:46px;font-size:16px}
+#adminSection button{min-height:44px;font-size:14px}
+#adminSection .row{align-items:stretch}
+#adminSection .toolrow{display:flex;gap:8px;flex-wrap:wrap}
+#adminSection .toolrow button{flex:1 1 130px}
+#adminSection .tablewrap{width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:10px}
+#adminSection table{min-width:620px;font-size:13px}
+#adminSection th,#adminSection td{padding:11px 9px;white-space:nowrap}
+#adminSection .status{font-size:13px;line-height:1.9;overflow-wrap:anywhere}
+@media(max-width:760px){
+ .top{height:auto;min-height:58px;padding:10px 12px;gap:8px}.brand{font-size:15px}.top-actions{gap:6px}.top-actions button{padding:9px 12px;min-height:40px}
+ .layout{display:flex;flex-direction:column;min-height:calc(100vh - 58px)}
+ aside{padding:10px;border:0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:9px}
+ .userbox{margin:0;padding:10px}.userrow{gap:9px}.avatar{width:38px;height:38px;flex:0 0 38px}
+ .navtitle{display:block;font-size:11px;margin:5px 3px 0}
+ #roomList.roomlist{display:flex;gap:7px;overflow-x:auto;overflow-y:hidden;max-height:none;padding:2px 0 7px;scrollbar-width:thin}
+ #roomList .room{width:auto;min-width:max-content;white-space:nowrap;padding:9px 12px;font-size:13px;border:1px solid var(--line);background:#14243a}
+ aside>.navbtn{width:100%;min-height:46px;text-align:right;padding:11px 12px;font-size:14px;border:1px solid var(--line);background:#14243a}
+ main{padding:12px}
+ .welcome{padding:14px}.welcome h2{font-size:18px}
+ .row{gap:8px}.row>*{min-width:0}
+ .panel{padding:14px}
+ .chat{height:60vh;min-height:360px}
+ .composer{gap:7px}.composer input[type=file]{max-width:100%;width:100%}
+ .footer{font-size:12px;padding:18px 8px}
+}
+@media(max-width:380px){.admin-shortcuts{grid-template-columns:1fr}.admin-hero{padding:14px}.admin-hero h2{font-size:17px}}
+
+
+
+
+</style>
+</head>
+<body>
+<section id="auth" class="loginwrap">
+ <div class="brandbox"><div class="logo">ش</div><h1>شهید بهشتی رودهن</h1><p class="small">سامانه ارتباطی مدرسه</p></div>
+ <div class="authbox">
+  <h3 style="margin:0">ورود به سامانه</h3>
+  <div class="entrygrid">
+   <button class="entry active" data-role="student">ورود دانش‌آموز</button>
+   <button class="entry" data-role="teacher">ورود معلم</button>
+   <button class="entry" data-role="vice_principal">ورود ناظم</button>
+   <button class="entry" data-role="manager">ورود مدیر</button>
+   <button class="entry" data-role="admin">پنل ادمین</button>
+  </div>
+  <form id="loginForm">
+   <div class="field" id="emailField"><label>ایمیل حساب</label><input id="email" type="email" autocomplete="username" required placeholder="ایمیل ثبت‌شده"></div>
+   <div class="field"><label id="passwordLabel">رمز عبور</label><input id="password" type="password" autocomplete="current-password" required></div>
+   <button id="loginBtn" style="width:100%">ورود</button>
+  </form>
+  <div id="loginMsg" class="status"></div>
+  <div class="toolrow"><button class="ghost" id="showRegister">ثبت‌نام دانش‌آموز</button></div>
+  <form id="registerForm" class="hidden panel">
+   <h3>ساخت حساب دانش‌آموز</h3>
+   <div class="field"><label>نام نمایشی</label><input id="regName" required maxlength="50"></div>
+   <div class="field"><label>ایمیل</label><input id="regEmail" type="email" required><p class="small">برای هر حساب باید ایمیل جداگانه و استفاده‌نشده وارد شود؛ ایمیل حساب ادمین یا کاربر دیگر قابل استفاده نیست.</p></div>
+   <div class="field"><label>کلاس</label><select id="regClass" required><option value="">در حال دریافت کلاس‌ها…</option></select></div>
+   <div class="field"><label>رمز اولیه کلاس</label><input id="regCode" required autocomplete="off"></div>
+   <div class="field"><label>رمز شخصی حساب (حداقل ۱۰ نویسه)</label><input id="regPassword" type="password" minlength="10" required></div>
+   <button style="width:100%">ساخت حساب</button><div id="regMsg" class="status"></div>
+   <p class="small">رمز اولیه فقط برای ثبت‌نام است و بعد از آن با ایمیل و رمز شخصی وارد می‌شوید. هیچ کد تأییدی به ایمیل ارسال نمی‌شود.</p>
+  </form>
+ </div>
+ <div class="footer">ساخته شده توسط کیان کیاشمشکی</div>
+</section>
+
+<div id="app" class="hidden">
+ <header class="top"><div class="brand">شهید بهشتی <span>رودهن</span></div><div class="top-actions"><span id="topName" class="small"></span><button class="ghost" id="logoutBtn">خروج</button></div></header>
+ <div class="layout">
+  <aside>
+   <div class="userbox"><div class="userrow"><div class="avatar" id="avatar">ش</div><div><div id="displayName">کاربر</div><div id="roleName" class="small"></div></div></div></div>
+   <div class="navtitle">گفت‌وگوها</div><div id="roomList" class="roomlist"><p class="small">در حال دریافت…</p></div>
+   <div class="navtitle">بخش‌ها</div>
+   <button class="navbtn active" data-section="chatSection">💬 پیام‌ها</button>
+   <button class="navbtn" id="studentFeedbackNav" data-section="studentFeedbackSection">📝 انتقادات و پیشنهادات</button>
+   <button class="navbtn" data-section="notificationsSection">🔔 اعلان‌ها</button>
+   <button class="navbtn" data-section="profileSection">⚙️ حساب من</button>
+   <button class="navbtn hidden" id="managerNav" data-section="managerSection">🏫 ابزار مدیر</button>
+   <button class="navbtn hidden" id="adminNav" data-section="adminSection">🛡 پنل ادمین</button>
+  </aside>
+  <main>
+   <div class="welcome"><h2 id="hello">خوش آمدید</h2><div class="small">پیام‌رسان مدرسه شهید بهشتی رودهن</div></div>
+   <section id="chatSection" class="section active">
+    <div class="chat"><div class="chathead"><span id="chatTitle">یک گفت‌وگو را انتخاب کنید</span><span id="roomKind" class="pill">مدرسه</span></div>
+     <div class="messages" id="messages"><div class="empty">برای دیدن پیام‌ها یک گروه یا کانال را انتخاب کنید.</div></div>
+     <form class="composer" id="sendForm"><input id="messageInput" type="text" maxlength="4000" placeholder="پیام خود را بنویسید…" autocomplete="off" disabled><input id="fileInput" type="file" accept="image/*,video/mp4,application/pdf,.pdf,.doc,.docx" disabled><button id="sendBtn" disabled>ارسال</button></form>
+    </div><div id="chatMsg" class="status"></div>
+   </section>
+   <section id="studentFeedbackSection" class="section">
+    <div class="panel"><h3>انتقادات و پیشنهادات</h3><p class="small">نظرها پس از ارسال قابل ویرایش یا حذف نیستند؛ لطفاً متن خود را با دقت بنویسید.</p><form id="studentFeedbackForm"><div class="field"><label>نظر شما</label><textarea id="studentFeedbackText" maxlength="3000" required placeholder="انتقاد، پیشنهاد یا نظر خود را بنویسید…"></textarea></div><button id="studentFeedbackSend">ارسال نظر</button></form><div id="studentFeedbackMsg" class="status"></div></div>
+   </section>
+   <section id="notificationsSection" class="section"><div class="panel"><h3>اعلان‌ها و اطلاعیه‌ها</h3><div id="notificationsList" class="status"></div></div></section>
+   <section id="profileSection" class="section">
+    <div class="panel"><h3>اطلاعات حساب</h3><form id="profileForm"><div class="field"><label>نام نمایشی</label><input id="profileName" maxlength="50" required></div><button>ذخیره نام</button></form></div>
+    <div class="panel"><h3>تغییر رمز عبور</h3><form id="passwordForm"><div class="field"><label>رمز جدید (حداقل ۱۰ نویسه)</label><input id="newPassword" type="password" minlength="10" required></div><button>تغییر رمز</button></form></div>
+    <div class="panel" id="deleteAccountPanel"><h3>حذف حساب</h3><p class="small">با حذف حساب، دسترسی شما به سامانه قطع می‌شود. این کار قابل بازگشت نیست.</p><button class="danger" id="deleteAccount">حذف حساب من</button></div>
+    <div class="panel hidden" id="adminLogoutPanel"><h3>خروج از پنل ادمین</h3><p class="small">با خروج از پنل، برای ورود دوباره فقط رمز اختصاصی ادمین را وارد کنید.</p><button id="adminLogoutBtn">خروج از حساب</button></div>
+   </section>
+
+   <section id="managerSection" class="section">
+    <div class="panel"><h3>ساخت گروه یا کانال</h3><p class="small">فقط مدیر مدرسه و ادمین اجازه ساخت گروه و کانال جدید دارند.</p><form id="createRoomForm"><div class="row"><select id="newRoomType"><option value="group">گروه</option><option value="channel">کانال</option></select><input id="newRoomTitle" placeholder="نام گروه یا کانال" required maxlength="80"><button>ایجاد</button></div></form><div id="roomCreateMsg" class="status"></div></div>
+    <div class="panel"><h3>مدیریت گروه‌ها و کانال‌ها</h3><div id="managedRooms" class="status">در حال دریافت فهرست…</div><div class="field"><label>افزودن اجباری کاربر به گروه یا کانال</label><select id="memberRoomSelect"><option value="">انتخاب گروه یا کانال</option></select></div><div class="row"><input id="memberSearchInput" placeholder="جست‌وجوی نام کاربر"><button type="button" id="memberSearchBtn">جست‌وجو</button></div><div id="memberSearchResults" class="status"></div></div>
+    <div class="panel"><h3>مدیریت اطلاعیه‌ها</h3><div id="managedBroadcasts" class="status">در حال دریافت اطلاعیه‌ها…</div></div>
+    <div class="panel"><h3>ارسال پیام همگانی</h3><form id="broadcastForm"><div class="field"><label>عنوان</label><input id="broadcastTitle" value="اطلاعیه مدرسه"></div><div class="field"><label>متن پیام</label><textarea id="broadcastBody" required maxlength="4000"></textarea></div><div class="field"><label>مخاطب</label><select id="broadcastClass"><option value="">همه دانش‌آموزان</option></select></div><button>ارسال اطلاعیه</button></form><div id="broadcastMsg" class="status"></div></div>
+   </section>
+
+   <section id="adminSection" class="section">
+    <div class="admin-hero"><div class="admin-mark">🛡️</div><div><h2>پنل مدیریت سامانه</h2><p>مدیریت کاربران، کلاس‌ها و تنظیمات پیام‌رسان</p></div></div>
+    <div class="panel"><h3>تغییر رمز ورود پنل ادمین</h3><form id="adminPinForm"><div class="field"><label>رمز جدید پنل (حداقل ۱۰ نویسه)</label><input id="adminNewPin" type="password" minlength="10" maxlength="128" required autocomplete="new-password"></div><div class="field"><label>تکرار رمز جدید</label><input id="adminNewPin2" type="password" minlength="10" maxlength="128" required autocomplete="new-password"></div><button>ذخیره رمز جدید</button></form><div id="adminPinMsg" class="status"></div><p class="small">این رمز فقط برای ورود به پنل ادمین است و با رمز حساب سایر کاربران تفاوت دارد.</p></div>
+    <div class="admin-shortcuts"><button class="ghost" onclick="document.getElementById('usersAdminCard').scrollIntoView({behavior:'smooth'})">👥 کاربران</button><button class="ghost" onclick="document.getElementById('staffAdminCard').scrollIntoView({behavior:'smooth'})">➕ ساخت حساب</button></div>
+    <div class="panel" id="studentFeedbackAdminCard"><h3>دریافت نظرات دانش‌آموزان</h3><div class="toolrow"><button type="button" class="secondary" id="refreshStudentFeedback">بارگذاری نظرات</button></div><div id="studentFeedbackAdminList" class="status">برای مشاهده نظرات، بارگذاری را بزنید.</div></div>
+    <div class="panel" id="usersAdminCard"><h3>مدیریت کاربران</h3><div class="toolrow"><button id="refreshUsers">بارگذاری کاربران</button></div><div id="usersTable" class="tablewrap status">برای مشاهده فهرست، بارگذاری را بزنید.</div></div>
+    <div class="panel" id="staffAdminCard"><h3>ساخت حساب مدیر، ناظم یا معلم</h3><form id="staffForm"><div class="field"><label>نوع حساب</label><select id="staffRole"><option value="manager">مدیر مدرسه</option><option value="vice_principal">ناظم</option><option value="teacher">معلم</option></select></div><div class="field"><label>نام نمایشی</label><input id="staffName" required></div><div class="field"><label>ایمیل</label><input id="staffEmail" type="email" required></div><div class="field"><label>رمز اولیه (حداقل ۱۰ نویسه)</label><input id="staffPassword" type="password" minlength="10" required></div><button>ساخت حساب</button></form><div id="staffMsg" class="status"></div></div>
+   </section>
+   <div id="appMsg" class="status"></div>
+   <div class="footer">ساخته شده توسط کیان کیاشمشکی</div>
+  </main>
+ </div>
+</div>
+<div id="toast" class="toast hidden"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const SUPABASE_URL="https://scqabovovzmozdgrjhep.supabase.co";
+const SUPABASE_KEY="sb_publishable_W-rJwzq60oXB_1E0Wb96dg_TYYTqFI5";
+const db=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
+const $=id=>document.getElementById(id);
+const roleLabels={student:"دانش‌آموز",teacher:"معلم",vice_principal:"ناظم",manager:"مدیر مدرسه",admin:"ادمین"};
+let selectedRole="student",currentUser=null,currentProfile=null,activeConversation=null,roomData=[],realtime=null,feedbackRealtime=null,allClasses=[],adminPinForSession=null;
+function status(id,msg){$(id).textContent=msg||""}
+function toast(msg){$("toast").textContent=msg;$("toast").classList.remove("hidden");setTimeout(()=>$("toast").classList.add("hidden"),3200)}
+function faDate(v){try{return new Date(v).toLocaleString("fa-IR",{dateStyle:"short",timeStyle:"short"})}catch{return ""}}
+async function restoreAdminSession(){
+ if(!adminPinForSession)throw Error("نشست ورود معتبر نیست؛ لطفاً از حساب خارج شوید و دوباره با رمز پنل ادمین وارد شوید.");
+ const {data:loginData,error:loginError}=await db.functions.invoke("school-admin-api",{body:{action:"admin_pin_login",password:adminPinForSession}});
+ if(loginError)throw Error("تمدید نشست ادمین ناموفق بود: "+(loginError.message||"خطای سرور"));
+ if(!loginData?.token_hash)throw Error(loginData?.error||"سرور نتوانست نشست تازه بسازد.");
+ const verified=await db.auth.verifyOtp({token_hash:loginData.token_hash,type:"magiclink"});
+ if(verified.error||!verified.data?.session?.access_token)throw Error("نشست تازه ادمین ساخته نشد؛ دوباره وارد شوید.");
+ return verified.data.session;
+}
+async function api(action,args={}){
+ if(action==="admin_pin_login"){
+  const {data,error}=await db.functions.invoke("school-admin-api",{body:{action,...args}});
+  if(error){let message=error.message||"ارتباط با سرور ناموفق بود.";try{const payload=error.context&&typeof error.context.json==="function"?await error.context.json():null;if(payload?.error)message=payload.error;}catch{}throw Error(message)}
+  if(data?.error)throw Error(data.error);return data;
+ }
+ let {data:sessionData,error:sessionError}=await db.auth.getSession();
+ if(sessionError)throw Error("دریافت نشست ورود ناموفق بود: "+sessionError.message);
+ let session=sessionData?.session;
+ if(!session?.access_token||!session.refresh_token||((session.expires_at||0)*1000<Date.now()+60000)){
+  let refreshed= session?.refresh_token ? await db.auth.refreshSession(session.refresh_token) : {error:new Error("missing refresh token"),data:null};
+  if(refreshed.error||!refreshed.data?.session?.access_token){
+   if(currentProfile?.role!=="admin"||!adminPinForSession)throw Error("نشست ورود معتبر نیست؛ خارج شوید و دوباره وارد شوید.");
+   session=await restoreAdminSession();
+  }else session=refreshed.data.session;
+ }
+ const invoke=()=>db.functions.invoke("school-admin-api",{body:{action,...args},headers:{Authorization:"Bearer "+session.access_token}});
+ let result=await invoke();
+ if(result.error&&currentProfile?.role==="admin"&&adminPinForSession&&(/401|403|jwt|token|session|unauthorized|invalid/i.test(result.error.message||""))){
+  session=await restoreAdminSession();result=await invoke();
+ }
+ const {data,error}=result;
+ if(error){let message=error.message||"ارتباط با سرور ناموفق بود.";try{const payload=error.context&&typeof error.context.json==="function"?await error.context.json():null;if(payload?.error)message=payload.error;}catch{}throw Error(message)}
+ if(data?.error)throw Error(data.error);return data;
+}
+function escapeHtml(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+async function loadClasses(){
+ const {data,error}=await db.from("school_classes").select("id,code,title").order("code");
+ if(error){status("regMsg","دریافت کلاس‌ها ناموفق بود.");return}
+ allClasses=data||[];
+ $("regClass").innerHTML='<option value="">انتخاب کلاس</option>'+allClasses.map(c=>`<option value="${c.id}">${escapeHtml(c.title)}</option>`).join("");
+ $("broadcastClass").innerHTML='<option value="">همه دانش‌آموزان</option>'+allClasses.map(c=>`<option value="${c.id}">${escapeHtml(c.title)}</option>`).join("");
+}
+function updateLoginMode(){const isAdmin=selectedRole==="admin";$("emailField").classList.toggle("hidden",isAdmin);$("email").required=!isAdmin;$("passwordLabel").textContent=isAdmin?"رمز ورود پنل ادمین":"رمز عبور";$("password").autocomplete=isAdmin?"current-password":"current-password";$("showRegister").classList.toggle("hidden",isAdmin);$("registerForm").classList.toggle("hidden",isAdmin);}
+document.querySelectorAll(".entry").forEach(b=>b.onclick=()=>{document.querySelectorAll(".entry").forEach(x=>x.classList.remove("active"));b.classList.add("active");selectedRole=b.dataset.role;updateLoginMode();});
+$("showRegister").onclick=()=>{$("registerForm").classList.toggle("hidden");};
+$("registerForm").addEventListener("submit",async e=>{
+ e.preventDefault();const btn=e.submitter;btn.disabled=true;status("regMsg","در حال ساخت حساب…");
+ try{
+  const {data,error}=await db.functions.invoke("school-student-register",{body:{display_name:$("regName").value.trim(),email:$("regEmail").value.trim(),class_id:$("regClass").value,class_code:$("regCode").value.trim(),password:$("regPassword").value}});
+  if(error)throw error;if(data?.error)throw Error(data.error);
+  status("regMsg",data.message||"ثبت‌نام انجام شد.");$("registerForm").reset();toast("حساب دانش‌آموز ساخته شد؛ اکنون وارد شوید.");
+ }catch(err){
+  let message=err?.message||"ثبت‌نام انجام نشد.";
+  try{if(err?.context&&typeof err.context.json==="function"){const payload=await err.context.json();if(payload?.error)message=payload.error;}}catch{}
+  if(/email_exists|already been registered|already registered/i.test(message))message="این ایمیل قبلاً در سامانه استفاده شده است. برای حساب دانش‌آموز باید ایمیل جداگانه‌ای وارد کنید.";
+  status("regMsg",message);
+ }finally{btn.disabled=false;}
+});
+$("loginForm").addEventListener("submit",async e=>{
+ e.preventDefault();$("loginBtn").disabled=true;status("loginMsg","در حال ورود…");
+ if(selectedRole==="admin"){
+  try{adminPinForSession=$("password").value;const result=await api("admin_pin_login",{password:adminPinForSession});const {data,error}=await db.auth.verifyOtp({token_hash:result.token_hash,type:"magiclink"});if(error||!data?.user||!data?.session?.refresh_token)throw error||new Error("نشست ادمین ساخته نشد؛ دوباره تلاش کنید.");await loadApp(data.user);}
+  catch(err){status("loginMsg",err?.message||"ورود ادمین ناموفق بود.");}
+  finally{$("loginBtn").disabled=false;}
+  return;
+ }
+ const {data,error}=await db.auth.signInWithPassword({email:$("email").value.trim(),password:$("password").value});
+ $("loginBtn").disabled=false;
+ if(error){status("loginMsg","ورود انجام نشد؛ ایمیل یا رمز را بررسی کنید.");return}
+ const actual=data.user?.app_metadata?.role;
+ if(actual!==selectedRole){await db.auth.signOut();status("loginMsg","این حساب برای گزینه ورود انتخاب‌شده نیست.");return}
+ await loadApp(data.user);
+});
+async function loadApp(user){
+ currentUser=user;activeConversation=null;
+ const {data:profile,error}=await db.from("school_user_profiles").select("user_id,username,display_name,role,class_id,is_banned,banned_until").eq("user_id",user.id).maybeSingle();
+ if(error||!profile){status("loginMsg","پروفایل مدرسه برای این حساب پیدا نشد.");await db.auth.signOut();return}
+ if(profile.is_banned&&(!profile.banned_until||new Date(profile.banned_until)>new Date())){await db.auth.signOut();status("loginMsg","دسترسی این حساب توسط مدرسه محدود شده است.");return}
+ currentProfile=profile;
+ $("auth").classList.add("hidden");$("app").classList.remove("hidden");
+ status("displayName",profile.display_name);status("topName",profile.display_name);status("roleName",roleLabels[profile.role]||"کاربر");status("avatar",(profile.display_name||"ش").slice(0,1));status("hello","سلام "+profile.display_name);$("profileName").value=profile.display_name;
+ if(["manager","admin"].includes(profile.role))$("managerNav").classList.remove("hidden");
+ if(profile.role==="admin")$("adminNav").classList.remove("hidden");else $("adminNav").classList.add("hidden");
+ $("studentFeedbackNav").classList.toggle("hidden",profile.role!=="student");
+ const {data:ann}=await db.from("school_announcement_room").select("conversation_id").eq("id",true).maybeSingle();announcementConversationId=ann?.conversation_id||null;
+ await loadRooms();await loadClasses();await loadNotifications();
+ if(["manager","admin"].includes(profile.role)){await loadManagedRooms();await loadBroadcasts();}
+ if(profile.role==="admin"){$("deleteAccountPanel").classList.add("hidden");$("adminLogoutPanel").classList.remove("hidden");await loadStudentFeedback();if(feedbackRealtime)await db.removeChannel(feedbackRealtime);feedbackRealtime=db.channel("student-feedback-admin").on("postgres_changes",{event:"INSERT",schema:"public",table:"student_feedback"},()=>loadStudentFeedback()).subscribe();}
+}
+async function loadRooms(){
+ const {data,error}=await db.from("conversation_members").select("conversation_id,role,conversations(id,type,title)").eq("user_id",currentUser.id);
+ if(error){status("appMsg","دریافت گفت‌وگوها ناموفق بود: "+error.message);return false}
+ roomData=(data||[]).filter(x=>x.conversations&&x.conversations.type!=="direct").map(x=>({id:x.conversation_id,title:x.conversations.title||"بدون نام",type:x.conversations.type,role:x.role}));
+ $("roomList").innerHTML="";
+ if(!roomData.length){$("roomList").innerHTML='<p class="small">هنوز گفت‌وگویی برای این حساب وجود ندارد.</p>';return}
+ roomData.forEach(r=>{const b=document.createElement("button");b.className="room"+(r.id===activeConversation?" active":"");const label=document.createElement("span");label.className="room-label";const name=document.createElement("span");name.textContent=(r.type==="channel"?"▣ ":"● ")+r.title;label.appendChild(name);b.appendChild(label);b.onclick=()=>{showSection("chatSection");openRoom(r)};$("roomList").appendChild(b)});
+ return true;
+}
+function showSection(id){document.querySelectorAll(".section").forEach(s=>s.classList.toggle("active",s.id===id));document.querySelectorAll(".navbtn").forEach(b=>b.classList.toggle("active",b.dataset.section===id));}
+document.querySelectorAll(".navbtn").forEach(b=>b.onclick=()=>{showSection(b.dataset.section);if(b.dataset.section==="adminSection"&&currentProfile?.role==="admin")loadStudentFeedback();});
+async function openRoom(room){
+ activeConversation=room.id;status("chatTitle",room.title);status("roomKind",room.type==="channel"?"کانال":"گروه");
+ const canPost=room.id!==announcementConversationId||["manager","admin"].includes(currentProfile.role);
+ $("messageInput").disabled=!canPost;$("fileInput").disabled=!canPost;$("sendBtn").disabled=!canPost;$("messageInput").placeholder=canPost?"پیام خود را بنویسید…":"این کانال فقط برای مدیر و ادمین قابل ارسال پیام است.";
+ document.querySelectorAll(".room").forEach((b)=>b.classList.toggle("active",b.querySelector(".room-label")?.textContent.includes(room.title)));
+ if(realtime)await db.removeChannel(realtime);
+ realtime=db.channel("school-chat-"+room.id).on("postgres_changes",{event:"*",schema:"public",table:"messages",filter:"conversation_id=eq."+room.id},async()=>{await loadMessages()}).subscribe((state)=>{if(state==="CHANNEL_ERROR"||state==="TIMED_OUT")status("chatMsg","اتصال لحظه‌ای برقرار نشد؛ در حال تلاش مجدد…")});
+ await loadMessages();
+}
+async function loadMessages(){
+ if(!activeConversation)return;
+ const {data,error}=await db.from("messages").select("id,sender_id,content,message_type,created_at,edited_at,deleted_at").eq("conversation_id",activeConversation).order("created_at",{ascending:true}).limit(150);
+ if(error){status("chatMsg","دریافت پیام‌ها ناموفق بود: "+error.message);return []}
+ const ids=[...new Set((data||[]).map(x=>x.sender_id))];let names={};
+ if(ids.length){const p=await db.from("school_user_profiles").select("user_id,display_name").in("user_id",ids);(p.data||[]).forEach(x=>names[x.user_id]=x.display_name)}
+ const box=$("messages");box.innerHTML="";
+ const visible=(data||[]).filter(m=>!m.deleted_at);
+ if(!visible.length){box.innerHTML='<div class="empty">هنوز پیامی در این گفت‌وگو نیست.</div>';return visible}
+ for(const m of visible){
+  const d=document.createElement("div");d.className="bubble"+(m.sender_id===currentUser.id?" mine":"");
+  const body=document.createElement("div");
+  if(["image","video","file"].includes(m.message_type)){
+   let meta={};try{meta=JSON.parse(m.content||"{}")}catch{}
+   const {data:signed}=await db.storage.from("school-chat-media").createSignedUrl(meta.path||"",3600);
+   if(signed?.signedUrl){
+    if(m.message_type==="image"){const im=document.createElement("img");im.src=signed.signedUrl;im.alt=meta.name||"تصویر";body.appendChild(im)}
+    else if(m.message_type==="video"){const v=document.createElement("video");v.src=signed.signedUrl;v.controls=true;body.appendChild(v)}
+    else{const a=document.createElement("a");a.href=signed.signedUrl;a.target="_blank";a.rel="noopener";a.className="filelink";a.textContent=meta.name||"دریافت فایل";body.appendChild(a)}
+   }else body.textContent="فایل در دسترس نیست.";
+  }else body.textContent=m.content||"";
+  const meta=document.createElement("div");meta.className="meta";meta.textContent=(names[m.sender_id]||"کاربر")+" · "+faDate(m.created_at)+(m.edited_at?" · ویرایش‌شده":"");d.append(body,meta);
+  if(m.sender_id===currentUser.id||["manager","admin"].includes(currentProfile.role)){
+   const tools=document.createElement("div");tools.className="msgtools";
+   if(m.message_type==="text"){const edit=document.createElement("button");edit.className="secondary";edit.textContent="ویرایش";edit.onclick=async()=>{const val=prompt("متن جدید پیام:",m.content||"");if(val===null||!val.trim())return;const {error}=await db.from("messages").update({content:val.trim(),edited_at:new Date().toISOString()}).eq("id",m.id);if(error)toast("ویرایش انجام نشد: "+error.message);else loadMessages()};tools.appendChild(edit)}
+   const del=document.createElement("button");del.className="danger";del.textContent="حذف";del.onclick=async()=>{if(!confirm("این پیام حذف شود؟"))return;const {error}=await db.from("messages").update({deleted_at:new Date().toISOString()}).eq("id",m.id);if(error)toast("حذف انجام نشد: "+error.message);else loadMessages()};tools.appendChild(del);d.appendChild(tools);
+  }
+  box.appendChild(d);
+ }
+ box.scrollTop=box.scrollHeight;
+ return visible;
+}
+async function sendAttachment(file,clientMessageId){
+ const allowed=["image/jpeg","image/png","image/webp","image/gif","video/mp4","video/webm","application/pdf","application/msword","application/vnd.openxmlformats-officedocument.wordprocessingml.document"];
+ if(!allowed.includes(file.type)&&!file.name.toLowerCase().endsWith(".pdf"))throw Error("این نوع فایل پشتیبانی نمی‌شود.");
+ if(file.size>50*1024*1024)throw Error("حداکثر حجم فایل ۵۰ مگابایت است.");
+ const path=activeConversation+"/"+crypto.randomUUID()+"-"+file.name.replace(/[^\w.\-\u0600-\u06FF]/g,"_");
+ const mime=file.type||(/\.pdf$/i.test(file.name)?"application/pdf":"application/octet-stream");
+ const {error:up}=await db.storage.from("school-chat-media").upload(path,file,{upsert:false,contentType:mime});if(up)throw up;
+ const type=(file.type||(/\.pdf$/i.test(file.name)?"application/pdf":"")).startsWith("image/")?"image":(file.type||"").startsWith("video/")?"video" :"file";
+ const {error}=await db.from("messages").insert({conversation_id:activeConversation,sender_id:currentUser.id,content:JSON.stringify({path,name:file.name,mime:file.type}),message_type:type,client_message_id:clientMessageId});
+ if(error){await db.storage.from("school-chat-media").remove([path]);throw error}
+}
+let messageSendInProgress=false;
+$("sendForm").addEventListener("submit",async e=>{
+ e.preventDefault();if(messageSendInProgress)return;if(!activeConversation)return;if(activeConversation===announcementConversationId&&!["manager","admin"].includes(currentProfile.role)){toast("فقط مدیر و ادمین می‌توانند در کانال اطلاع‌رسانی پیام بفرستند.");return}const content=$("messageInput").value.trim(),file=$("fileInput").files[0];if(!content&&!file)return;
+ messageSendInProgress=true;$("sendBtn").disabled=true;$("fileInput").disabled=true;
+ const textClientMessageId=crypto.randomUUID(),attachmentClientMessageId=crypto.randomUUID();
+ let optimistic=null;try{if(content){optimistic=document.createElement("div");optimistic.className="bubble mine";optimistic.textContent=content;optimistic.style.opacity=".7";$("messages").appendChild(optimistic);$("messages").scrollTop=$("messages").scrollHeight;const {error}=await db.from("messages").insert({conversation_id:activeConversation,sender_id:currentUser.id,content,message_type:"text",client_message_id:textClientMessageId});if(error)throw error}
+  if(file)await sendAttachment(file,attachmentClientMessageId);$("messageInput").value="";$("fileInput").value="";await loadMessages();
+ }catch(err){optimistic?.remove();status("chatMsg","ارسال انجام نشد: "+err.message)}finally{messageSendInProgress=false;const canSend=activeConversation!==announcementConversationId||["manager","admin"].includes(currentProfile.role);$("sendBtn").disabled=!canSend;$("fileInput").disabled=!canSend}
+});
+
+async function loadStudentFeedback(){
+ const box=$("studentFeedbackAdminList");if(!box)return;box.textContent="در حال دریافت نظرات…";
+ const {data,error}=await db.from("student_feedback").select("id,student_id,message,created_at").order("created_at",{ascending:false}).limit(300);
+ if(error){box.textContent="دریافت نظرات ناموفق بود: "+error.message;return}
+ const ids=[...new Set((data||[]).map(x=>x.student_id))];let names={};
+ if(ids.length){const q=await db.from("school_user_profiles").select("user_id,display_name,class_id").in("user_id",ids);(q.data||[]).forEach(x=>{const cl=allClasses.find(c=>c.id===x.class_id);names[x.user_id]=(x.display_name||"دانش‌آموز")+(cl?" · "+cl.title:"")})}
+ box.innerHTML=(data||[]).map(x=>`<div class="panel"><b>${escapeHtml(names[x.student_id]||"دانش‌آموز")}</b><p style="white-space:pre-wrap;overflow-wrap:anywhere">${escapeHtml(x.message)}</p><small class="muted">${faDate(x.created_at)}</small></div>`).join("")||"هنوز نظری ثبت نشده است.";
+}
+$("refreshStudentFeedback").onclick=loadStudentFeedback;
+$("studentFeedbackForm").addEventListener("submit",async e=>{
+ e.preventDefault();if(currentProfile?.role!=="student")return;const btn=$("studentFeedbackSend"),message=$("studentFeedbackText").value.trim();if(message.length<3){status("studentFeedbackMsg","متن نظر باید حداقل ۳ نویسه باشد.");return}btn.disabled=true;
+ try{const {error}=await db.from("student_feedback").insert({student_id:currentUser.id,message});if(error)throw error;$("studentFeedbackForm").reset();status("studentFeedbackMsg","نظر شما با موفقیت ثبت شد. امکان ویرایش یا حذف آن وجود ندارد.");}
+ catch(err){status("studentFeedbackMsg","ثبت نظر انجام نشد: "+err.message)}finally{btn.disabled=false;}
+});
+
+async function loadNotifications(){
+ const {data,error}=await db.from("notifications").select("id,type,title,body,created_at,read_at").eq("user_id",currentUser.id).order("created_at",{ascending:false}).limit(40);
+ if(error){status("notificationsList","دریافت اعلان‌ها ناموفق بود.");return}
+ $("notificationsList").innerHTML=(data||[]).map(n=>`<div class="panel"><b>${escapeHtml(n.title||"اعلان")}</b><p>${escapeHtml(n.body||"")}</p><small class="muted">${faDate(n.created_at)}</small>${!n.read_at?` <button class="secondary" onclick="markRead('${n.id}')">خواندم</button>`:""}</div>`).join("")||"اعلانی وجود ندارد.";
+}
+window.markRead=async id=>{await db.from("notifications").update({read_at:new Date().toISOString()}).eq("id",id);loadNotifications()};
+async function loadUsers(){
+ $("usersTable").textContent="در حال دریافت فهرست…";
+ try{const data=await api("list_users");const users=data.users||[];
+  $("usersTable").innerHTML='<table><tr><th>نام</th><th>ایمیل</th><th>نقش</th><th>کلاس</th><th>وضعیت</th><th>عملیات</th></tr>'+users.map(u=>`<tr><td>${escapeHtml(u.display_name||"—")}</td><td>${escapeHtml(u.email||"—")}</td><td>${escapeHtml(roleLabels[u.role]||u.role||"—")}</td><td>${escapeHtml((allClasses.find(c=>c.id===u.class_id)||{}).title||"—")}</td><td>${u.is_banned?"محدود":"فعال"}</td><td><button class="secondary" onclick="changeUserPassword('${u.user_id}')">رمز جدید</button> <button class="${u.is_banned?"success":"danger"}" onclick="toggleBan('${u.user_id}',${!!u.is_banned})">${u.is_banned?"رفع محدودیت":"محدودسازی"}</button> <button class="danger" onclick="removeUser('${u.user_id}')">حذف</button></td></tr>`).join("")+'</table>';
+ }catch(e){$("usersTable").textContent="خطا: "+e.message}
+}
+window.changeUserPassword=async id=>{const p=prompt("رمز جدید (حداقل ۱۰ نویسه):");if(!p)return;if(p.length<10){toast("رمز باید حداقل ۱۰ نویسه باشد.");return}try{await api("change_password",{user_id:id,password:p});toast("رمز تغییر کرد.")}catch(e){toast(e.message)}};
+window.toggleBan=async(id,banned)=>{const hours=banned?0:Number(prompt("مدت محدودیت به ساعت (۰ یعنی دائمی):","24")||0);try{await api(banned?"unban":"ban",{user_id:id,hours});toast("وضعیت حساب به‌روزرسانی شد.");loadUsers()}catch(e){toast(e.message)}};
+window.removeUser=async id=>{if(!confirm("حساب این کاربر حذف شود؟"))return;try{await api("delete_user",{user_id:id});toast("حساب حذف شد.");loadUsers()}catch(e){toast(e.message)}};
+$("refreshUsers").onclick=loadUsers;
+$("staffForm").addEventListener("submit",async e=>{e.preventDefault();const btn=e.submitter;btn.disabled=true;try{await api("create_staff",{role:$("staffRole").value,email:$("staffEmail").value.trim(),display_name:$("staffName").value.trim(),password:$("staffPassword").value});status("staffMsg","حساب ساخته شد.");$("staffForm").reset();toast("حساب جدید ساخته شد.")}catch(err){status("staffMsg",err.message)}finally{btn.disabled=false}});
+$("createRoomForm").addEventListener("submit",async e=>{e.preventDefault();try{const type=$("newRoomType").value;await api(type==="group"?"create_group":"create_channel",{title:$("newRoomTitle").value.trim()});status("roomCreateMsg","ساخته شد.");$("newRoomTitle").value="";await loadRooms();await loadManagedRooms()}catch(err){status("roomCreateMsg",err.message)}});
+$("broadcastForm").addEventListener("submit",async e=>{e.preventDefault();try{const r=await api("send_broadcast",{title:$("broadcastTitle").value,body:$("broadcastBody").value,class_id:$("broadcastClass").value||null});status("broadcastMsg","اطلاعیه برای "+r.recipients+" دانش‌آموز ارسال شد.");$("broadcastBody").value="";await loadBroadcasts()}catch(err){status("broadcastMsg",err.message)}});
+async function loadManagedRooms(){try{const r=await api("list_rooms"),rooms=(r.rooms||[]).filter(x=>["group","channel"].includes(x.type));$("memberRoomSelect").innerHTML='<option value="">انتخاب گروه یا کانال</option>'+rooms.map(x=>`<option value="${x.id}">${escapeHtml(x.title||x.type)}</option>`).join("");$("managedRooms").innerHTML=rooms.map(x=>`<div class="panel"><b>${x.type==="channel"?"کانال":"گروه"}: ${escapeHtml(x.title||"بدون نام")}</b><div class="toolrow"><button class="secondary" onclick="editRoom('${x.id}')">ویرایش نام</button><button class="danger" onclick="deleteRoom('${x.id}')">حذف</button></div></div>`).join("")||"گروهی یا کانالی وجود ندارد."}catch(e){status("managedRooms","خطا: "+e.message)}}
+window.editRoom=async id=>{const title=prompt("نام جدید گروه یا کانال:");if(title===null||!title.trim())return;try{await api("update_room",{conversation_id:id,title:title.trim()});toast("نام تغییر کرد.");await loadManagedRooms();await loadRooms()}catch(e){toast("ویرایش نام ناموفق بود: "+e.message)}};
+window.deleteRoom=async id=>{if(!confirm("این گروه یا کانال و پیام‌های آن حذف شود؟"))return;try{await api("delete_room",{conversation_id:id});toast("گروه یا کانال حذف شد.");await loadManagedRooms();await loadRooms()}catch(e){toast("حذف انجام نشد: "+e.message)}};
+$("memberSearchBtn").onclick=async()=>{try{const roomId=$("memberRoomSelect").value;if(!roomId)throw Error("ابتدا گروه یا کانال را انتخاب کن.");const r=await api("search_school_users",{query:$("memberSearchInput").value.trim()});$("memberSearchResults").innerHTML=(r.users||[]).map(u=>`<div class="row panel"><span>${escapeHtml(u.display_name)} <small>(${escapeHtml(roleLabels[u.role]||u.role)})</small></span><button onclick="forceAddMember('${roomId}','${u.user_id}')">افزودن</button></div>`).join("")||"کاربری پیدا نشد."}catch(e){status("memberSearchResults",e.message)}};
+window.forceAddMember=async(roomId,userId)=>{try{await api("add_room_member",{conversation_id:roomId,user_id:userId});toast("کاربر به گروه اضافه شد.")}catch(e){toast("افزودن کاربر ناموفق بود: "+e.message)}};
+async function loadBroadcasts(){try{const r=await api("list_broadcasts");$("managedBroadcasts").innerHTML=(r.broadcasts||[]).map(x=>`<div class="panel"><b>${escapeHtml(x.title||"اطلاعیه")}</b><p>${escapeHtml(x.body||"")}</p><small>${faDate(x.created_at)}</small><div class="toolrow"><button class="secondary" onclick="editBroadcast('${x.id}')">ویرایش</button><button class="danger" onclick="deleteBroadcast('${x.id}')">حذف</button></div></div>`).join("")||"اطلاعیه‌ای ثبت نشده است."}catch(e){status("managedBroadcasts","خطا: "+e.message)}}
+window.editBroadcast=async id=>{const title=prompt("عنوان جدید:");if(title===null)return;const body=prompt("متن جدید اطلاعیه:");if(body===null||!body.trim())return;try{await api("update_broadcast",{id,title:title.trim(),body:body.trim()});toast("اطلاعیه ویرایش شد.");await loadBroadcasts()}catch(e){toast("ویرایش ناموفق بود: "+e.message)}};
+window.deleteBroadcast=async id=>{if(!confirm("این اطلاعیه حذف شود؟"))return;try{await api("delete_broadcast",{id});toast("اطلاعیه حذف شد.");await loadBroadcasts()}catch(e){toast("حذف ناموفق بود: "+e.message)}};
+$("profileForm").addEventListener("submit",async e=>{e.preventDefault();const name=$("profileName").value.trim();if(name.length<2||name.length>50){toast("نام باید بین ۲ تا ۵۰ نویسه باشد.");return}const {error}=await db.from("school_user_profiles").update({display_name:name}).eq("user_id",currentUser.id);if(error){toast(error.message);return}currentProfile.display_name=name;status("displayName",name);status("topName",name);status("hello","سلام "+name);toast("نام ذخیره شد.")});
+$("passwordForm").addEventListener("submit",async e=>{e.preventDefault();const p=$("newPassword").value;if(p.length<10){toast("رمز باید حداقل ۱۰ نویسه باشد.");return}const {error}=await db.auth.updateUser({password:p});if(error)toast(error.message);else{toast("رمز عبور تغییر کرد.");$("passwordForm").reset()}});
+$("deleteAccount").onclick=async()=>{if(!confirm("حساب شما برای همیشه حذف شود؟"))return;try{const {error}=await db.functions.invoke("delete-account",{body:{}});if(error)throw error;await db.auth.signOut();location.reload()}catch(e){toast("حذف حساب ناموفق بود: "+e.message)}};
+async function logoutCurrentAccount(){adminPinForSession=null;if(realtime)await db.removeChannel(realtime);if(feedbackRealtime)await db.removeChannel(feedbackRealtime);await db.auth.signOut();location.reload()}
+$("logoutBtn").onclick=logoutCurrentAccount;
+$("adminLogoutBtn").onclick=logoutCurrentAccount;
+$("adminPinForm").addEventListener("submit",async e=>{e.preventDefault();const p=$("adminNewPin").value,p2=$("adminNewPin2").value;if(p.length<10){status("adminPinMsg","رمز باید حداقل ۱۰ نویسه باشد.");return}if(p!==p2){status("adminPinMsg","تکرار رمز با رمز جدید یکسان نیست.");return}const btn=e.submitter;btn.disabled=true;try{await api("admin_pin_change",{password:p});adminPinForSession=p;$("adminPinForm").reset();status("adminPinMsg","رمز ورود پنل ادمین با موفقیت تغییر کرد.");}catch(err){status("adminPinMsg",err.message||"تغییر رمز انجام نشد.");}finally{btn.disabled=false;}});
+
+db.auth.getSession().then(({data})=>{if(data.session)loadApp(data.session.user)});
+db.auth.onAuthStateChange((_event,session)=>{if(!session){currentUser=null;currentProfile=null}});
+loadClasses();
+</script>
+</body></html>
